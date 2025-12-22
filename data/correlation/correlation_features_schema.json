@@ -1,0 +1,131 @@
+{
+  "description": "Correlation feature vectors for ML model training/inference. IMPORTANT: Correlation \u2260 Identification. These features are for decision support, NOT proof of guilt.",
+  "columns": {
+    "suspect_id": {
+      "dtype": "object",
+      "description": "Unique identifier for suspect observation"
+    },
+    "exit_event_id": {
+      "dtype": "int64",
+      "description": "Unique identifier for exit event"
+    },
+    "time_alignment_score": {
+      "dtype": "float64",
+      "description": "Time window alignment score [0,1] (1=perfect alignment)"
+    },
+    "traffic_volume_similarity": {
+      "dtype": "float64",
+      "description": "Traffic volume similarity score [0,1]"
+    },
+    "burst_similarity": {
+      "dtype": "float64",
+      "description": "Burst pattern similarity score [0,1]"
+    },
+    "guard_overlap_probability": {
+      "dtype": "float64",
+      "description": "Guard node overlap probability [0,1]"
+    },
+    "path_likelihood_weight": {
+      "dtype": "float64",
+      "description": "Path likelihood weight based on consensus [0,1]"
+    },
+    "pcap_interarrival_similarity": {
+      "dtype": "float64",
+      "description": "PCAP packet inter-arrival time similarity [0,1]"
+    },
+    "pcap_flow_duration_similarity": {
+      "dtype": "float64",
+      "description": "PCAP flow duration similarity [0,1]"
+    },
+    "pcap_packet_count_similarity": {
+      "dtype": "float64",
+      "description": "PCAP packet count similarity [0,1]"
+    },
+    "pcap_directionality_similarity": {
+      "dtype": "float64",
+      "description": "PCAP upload/download directionality similarity [0,1]"
+    },
+    "pcap_burst_density_similarity": {
+      "dtype": "float64",
+      "description": "PCAP burst density pattern similarity [0,1]"
+    },
+    "correlation_score": {
+      "dtype": "float64",
+      "description": "Combined correlation score [0,1] (NOT confidence of guilt)"
+    },
+    "exit_timestamp": {
+      "dtype": "datetime64[ns, UTC]",
+      "description": "Exit event timestamp (UTC)"
+    },
+    "suspect_timestamp": {
+      "dtype": "datetime64[ns, UTC]",
+      "description": "Suspect observation timestamp (UTC)"
+    },
+    "exit_ip": {
+      "dtype": "object",
+      "description": "Exit node IP address"
+    },
+    "exit_port": {
+      "dtype": "int64",
+      "description": "Exit node port"
+    },
+    "time_alignment_score_normalized": {
+      "dtype": "float64",
+      "description": "Feature column"
+    },
+    "traffic_volume_similarity_normalized": {
+      "dtype": "float64",
+      "description": "Feature column"
+    },
+    "burst_similarity_normalized": {
+      "dtype": "float64",
+      "description": "Feature column"
+    },
+    "guard_overlap_probability_normalized": {
+      "dtype": "float64",
+      "description": "Feature column"
+    },
+    "path_likelihood_weight_normalized": {
+      "dtype": "float64",
+      "description": "Feature column"
+    },
+    "pcap_interarrival_similarity_normalized": {
+      "dtype": "float64",
+      "description": "Feature column"
+    },
+    "pcap_flow_duration_similarity_normalized": {
+      "dtype": "float64",
+      "description": "Feature column"
+    },
+    "pcap_packet_count_similarity_normalized": {
+      "dtype": "float64",
+      "description": "Feature column"
+    },
+    "pcap_directionality_similarity_normalized": {
+      "dtype": "float64",
+      "description": "Feature column"
+    },
+    "pcap_burst_density_similarity_normalized": {
+      "dtype": "float64",
+      "description": "Feature column"
+    },
+    "correlation_score_normalized": {
+      "dtype": "float64",
+      "description": "Feature column"
+    }
+  },
+  "row_count": 49006,
+  "correlation_dimensions": [
+    "time_alignment_score",
+    "traffic_volume_similarity",
+    "burst_similarity",
+    "guard_overlap_probability",
+    "path_likelihood_weight",
+    "pcap_interarrival_similarity",
+    "pcap_flow_duration_similarity",
+    "pcap_packet_count_similarity",
+    "pcap_directionality_similarity",
+    "pcap_burst_density_similarity"
+  ],
+  "disclaimer": "Correlation increases confidence; it does not prove identity. Final attribution is performed only by ML models and human investigators."
+}

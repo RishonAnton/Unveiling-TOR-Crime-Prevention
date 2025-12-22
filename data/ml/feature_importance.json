@@ -1,0 +1,13 @@
+{
+  "time_alignment_score": 0.12210517303876868,
+  "traffic_volume_similarity": 0.14089512484424657,
+  "burst_similarity": 0.04124770481011227,
+  "guard_overlap_probability": 0.044263692693231,
+  "path_likelihood_weight": 0.0,
+  "pcap_interarrival_similarity": 0.10460948998430707,
+  "pcap_flow_duration_similarity": 0.10378928775600409,
+  "pcap_packet_count_similarity": 0.11841443164353649,
+  "pcap_directionality_similarity": 0.061408713793030006,
+  "pcap_burst_density_similarity": 0.08271102921301239,
+  "correlation_score": 0.18055535222375144
+}
