@@ -1,4 +1,4 @@
-# TOR Forensic Decision-Support (Hackathon Prototype)
+# TOR Forensic Decision-Support (HACKATHON PROTOTYPE)
 
 This repository contains a **forensic decision-support system** designed for **law enforcement and analysts** working with **TOR-related investigations**.
 
