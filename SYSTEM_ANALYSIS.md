@@ -2,7 +2,7 @@
 
 ## Question 1: What data are we finding from the Consensus file?
 
-### Currently Extracted:
+### Currently extracted:
 ✅ **Nickname** (e.g., "lisdex", "SENDNOOSEplz")  
 ✅ **Fingerprint** (base64 identity digest, e.g., "AAAErLudKby6FyVrs1ko3b/Iq6k")  
 ✅ **Flags** (Exit, Guard, Stable, Running, Fast, HSDir, V2Dir, Valid)  
