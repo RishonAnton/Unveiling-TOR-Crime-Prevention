@@ -44,7 +44,7 @@ def main():
     print("=" * 60)
     print()
     
-    # Step 1: Load consensus
+    # Step 1: Loading consensuS
     print("[1/5] Loading TOR consensus...")
     consensus_df, _ = collect_latest_consensus(Path("data/tor_consensus"))
     print(f"✓ Loaded consensus with {len(consensus_df)} relays")
