@@ -17,7 +17,7 @@ from typing import List, Optional
 
 from pydantic import BaseModel, Field
 
-
+#PcapMetadata
 class PcapMetadata(BaseModel):
     """
     Structured metadata extracted from PCAP files.
