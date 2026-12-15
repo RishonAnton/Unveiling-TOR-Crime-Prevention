@@ -27,7 +27,7 @@ python test_ml_pipeline_enhanced.py
 
 The script will:
 
-1. **Load correlation features** from Phase 3 (or generate synthetic data)
+1. **Load correlation featuresss** from Phase 3 (or generate synthetic data)
 2. **Engineer advanced features** (temporal, statistical, interactions)
 3. **Train baseline model** (Random Forest with basic features)
 4. **Train enhanced model** (XGBoost with advanced features)
