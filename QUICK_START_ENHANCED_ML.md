@@ -16,7 +16,7 @@ python test_ml_pipeline_enhanced.py
 The script will show:
 - ✅ Baseline vs Enhanced model comparison
 - ✅ Performance metrics (ROC-AUC, Precision, Recall)
-- ✅ Feature importance rankings
+- ✅ feature importance rankings
 - ✅ Top ranked suspects
 - ✅ Saved model in `data/ml_enhanced/`
 
