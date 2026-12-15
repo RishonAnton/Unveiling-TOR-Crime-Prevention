@@ -34,7 +34,7 @@ The script will show:
 
 **Improvement**: +10-15% better accuracy!
 
-## 📁 Output Files
+## 📁 output Files
 
 After running, check:
 - `data/ml_enhanced/enhanced_model.pkl` - Trained model
