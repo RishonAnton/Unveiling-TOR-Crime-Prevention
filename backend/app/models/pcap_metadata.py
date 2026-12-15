@@ -31,7 +31,7 @@ class PcapMetadata(BaseModel):
     - Identify timing signatures and burst patterns
     """
     
-    # Timestamp and identification
+    # Timestamp and Identification
     timestamp: datetime = Field(..., description="Start timestamp of the flow/session (UTC)")
     suspect_id: str = Field(..., description="Suspect identifier this PCAP is associated with")
     flow_id: str = Field(..., description="Unique flow identifier within the PCAP")
