@@ -2,7 +2,7 @@
 
 ## 🔍 Honest Assessment: Real-World Value
 
-### ✅ What This System CAN Do (Realistic Value)
+### ✅ What This system CAN Do (Realistic Value)
 
 1. **Investigator Decision Support**
    - **Prioritization Tool**: Helps investigators focus on high-probability suspects
