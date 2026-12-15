@@ -14,7 +14,7 @@ Phase 3: Enhanced Correlation Engine
     ↓
     Add PCAP-derived features to correlation vectors
     ↓
-Phase 4: ML Pipeline (uses enhanced features)
+Phase 4: ml Pipeline (uses enhanced features)
 ```
 
 ## New Components
