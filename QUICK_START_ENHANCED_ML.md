@@ -20,7 +20,7 @@ The script will show:
 - ✅ Top ranked suspects
 - ✅ Saved model in `data/ml_enhanced/`
 
-## 📊 What to Expect
+## 📊 what to expect
 
 **Baseline Model** (Random Forest):
 - ROC-AUC: ~0.75
@@ -34,7 +34,7 @@ The script will show:
 
 **Improvement**: +10-15% better accuracy!
 
-## 📁 Output Files
+## 📁 output Files
 
 After running, check:
 - `data/ml_enhanced/enhanced_model.pkl` - Trained model
