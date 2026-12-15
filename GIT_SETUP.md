@@ -10,7 +10,7 @@
    git --version
    ```
 
-## Push to GitHub Repository
+## push to GitHub Repository
 
 ### Step 1: Initialize Git Repository
 ```powershell
