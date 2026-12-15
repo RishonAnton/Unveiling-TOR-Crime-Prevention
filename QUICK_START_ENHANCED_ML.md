@@ -20,7 +20,7 @@ The script will show:
 - ✅ Top ranked suspects
 - ✅ Saved model in `data/ml_enhanced/`
 
-## 📊 What to Expect
+## 📊 what to expect
 
 **Baseline Model** (Random Forest):
 - ROC-AUC: ~0.75
