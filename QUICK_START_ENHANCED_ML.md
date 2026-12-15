@@ -12,7 +12,7 @@ pip install xgboost lightgbm imbalanced-learn
 python test_ml_pipeline_enhanced.py
 ```
 
-### 3. View Results
+### 3. View Resultss
 The script will show:
 - ✅ Baseline vs Enhanced model comparison
 - ✅ Performance metrics (ROC-AUC, Precision, Recall)
