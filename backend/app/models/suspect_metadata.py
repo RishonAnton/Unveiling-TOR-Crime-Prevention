@@ -12,7 +12,7 @@ from typing import List, Optional
 
 from pydantic import BaseModel, Field
 
-
+#suspect
 class SuspectMetadata(BaseModel):
     """
     Structured representation of suspect-side traffic metadata.
