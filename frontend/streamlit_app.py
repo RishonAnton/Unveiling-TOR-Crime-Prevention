@@ -35,7 +35,7 @@ st.set_page_config(
     initial_sidebar_state="collapsed",  # Collapsed to reduce initial load
 )
 
-# Modern Dark Theme CSS
+# Modern Dark Themed CSS
 st.markdown(
     """
     <style>
