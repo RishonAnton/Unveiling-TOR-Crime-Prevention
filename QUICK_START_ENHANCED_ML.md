@@ -47,7 +47,7 @@ After running, check:
 - Final attribution requires **human investigation**
 - Correlation ≠ Identification
 
-## 📖 Full Documentation
+## 📖 full documentation
 
 See `HOW_TO_RUN_ENHANCED_ML.md` for detailed instructions.
 
