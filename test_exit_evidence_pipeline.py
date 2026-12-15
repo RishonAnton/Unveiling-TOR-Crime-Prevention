@@ -31,7 +31,7 @@ def main():
     print("Phase 2: Exit Node Evidence Ingestion Pipeline Test")
     print("=" * 60)
 
-    # Step 1: Load TOR consensus
+    # Step 1: Loading TOr consensuS
     print("\n[1/6] Loading TOR consensus...")
     consensus_df, consensus_meta = collect_latest_consensus(
         output_dir=Path("data/tor_consensus")
