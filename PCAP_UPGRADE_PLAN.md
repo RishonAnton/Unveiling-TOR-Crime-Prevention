@@ -3,7 +3,7 @@
 ## Overview
 Enhance the TOR Metadata Correlation System by integrating PCAP file processing to extract additional correlation features.
 
-## Architecture
+## architecture
 
 ```
 Phase 2.5: PCAP Processing (NEW)
