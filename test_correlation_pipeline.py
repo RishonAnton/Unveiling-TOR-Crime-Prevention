@@ -75,8 +75,7 @@ def main():
     else:
         start_time = None
         end_time = None
-
-    # Step 3: Generate synthetic suspect metadata aligned with exit event timestamps
+    # Step 3: generating synthetic suspect metadata aligned with exit event timestamps
     print("\n[3/5] Generating synthetic suspect metadata...")
     suspect_metadata = generate_synthetic_suspect_metadata(
         num_suspects=100,
